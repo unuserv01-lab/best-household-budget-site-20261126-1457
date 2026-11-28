@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pengeluaran — Duit Kas Rumah</title>
+<meta name="description" content="Catat pengeluaran per amplop. Saldo amplop berkurang, grafik ikut berubah, data tersimpan di peramban.">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/budget.js" defer></script>
+</head>
+<body data-halaman="pengeluaran">
+<header class="situs">
+  <a class="merek" href="index.html">Duit Kas Rumah</a>
+  <p class="tagline">Uang gaji dijaga di meja makan — bukan di kepala.</p>
+  <nav class="utama" aria-label="Navigasi utama">
+    <a data-nav="index" href="index.html">Dasbor</a>
+    <a data-nav="amplop" href="amplop.html">Amplop</a>
+    <a data-nav="pengeluaran" href="pengeluaran.html">Pengeluaran</a>
+    <a data-nav="tagihan" href="tagihan.html">Tagihan</a>
+    <a data-nav="grafik" href="grafik.html">Grafik</a>
+    <a data-nav="simulasi" href="simulasi.html">Simulasi</a>
+  </nav>
+</header>
+<main>
+  <h1>Pengeluaran — 40 transaksi tercatat</h1>
+  <p>Setiap rupiah keluar dicatat ke amplopnya. Contoh: bensin Rp 45.000 membuat saldo amplop Transport turun dari Rp 900.000 menjadi Rp 855.000.</p>
+
+  <section class="kartu">
+    <h2>Catat pengeluaran baru</h2>
+    <form id="form-transaksi">
+      <label for="tx-tanggal">Tanggal</label>
+      <input type="date" id="tx-tanggal" required>
+      <label for="tx-amplop">Amplop</label>
+      <select id="tx-amplop"></select>
+      <label for="tx-keterangan">Keterangan</label>
+      <input type="text" id="tx-keterangan" placeholder="Misalnya: Bensin Rp 45.000" required maxlength="80">
+      <label for="tx-jumlah">Jumlah (Rp)</label>
+      <input type="number" id="tx-jumlah" min="1000" step="500" placeholder="45000" required>
+      <p class="kecil" id="saldo-cepat">Pilih amplop untuk melihat saldonya.</p>
+      <div class="tombol-baris"><button type="submit">Catat pengeluaran</button></div>
+    </form>
+  </section>
+
+  <section class="kartu">
+    <h2>Saldo tiap amplop</h2>
+    <div id="saldo-amplop"></div>
+  </section>
+
+  <section class="kartu">
+    <h2>Daftar transaksi</h2>
+    <p><span class="angka" id="jumlah-transaksi">40 transaksi</span> · total <span class="angka" id="total-transaksi">Rp 5.582.000</span></p>
+    <div class="filter-baris" role="group" aria-label="Saring transaksi per amplop">
+      <button type="button" class="filter-btn" data-filter="semua" aria-pressed="true">Semua</button>
+      <button type="button" class="filter-btn" data-filter="makan" aria-pressed="false">Makan</button>
+      <button type="button" class="filter-btn" data-filter="transport" aria-pressed="false">Transport</button>
+      <button type="button" class="filter-btn" data-filter="listrik" aria-pressed="false">Listrik &amp; Air</button>
+      <button type="button" class="filter-btn" data-filter="sekolah" aria-pressed="false">Sekolah</button>
+      <button type="button" class="filter-btn" data-filter="cicilan" aria-pressed="false">Cicilan</button>
+      <button type="button" class="filter-btn" data-filter="arisan" aria-pressed="false">Arisan</button>
+      <button type="button" class="filter-btn" data-filter="pulsa" aria-pressed="false">Pulsa</button>
+      <button type="button" class="filter-btn" data-filter="kesehatan" aria-pressed="false">Kesehatan</button>
+      <button type="button" class="filter-btn" data-filter="hiburan" aria-pressed="false">Hiburan</button>
+    </div>
+    <ul class="daftar" id="daftar-transaksi"></ul>
+    <p><a href="grafik.html">Lihat grafik alokasi lawan realisasi</a> · <a href="index.html">Kembali ke dasbor</a></p>
+  </section>
+</main>
+<footer class="situs">
+  <p>Duit Kas Rumah — transaksi baru tersimpan di peramban ini dan bertahan setelah halaman dimuat ulang.</p>
+  <div class="tombol-baris"><button type="button" class="sekunder tombol-reset">Reset ke data contoh</button></div>
+</footer>
+</body>
+</html>

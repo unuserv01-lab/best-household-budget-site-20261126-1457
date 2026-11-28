@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duit Kas Rumah — Anggaran Keluarga November 2026</title>
+<meta name="description" content="Duit Kas Rumah: anggaran rumah tangga Indonesia dengan metode amplop. Gaji Rp 7.500.000 dipecah ke 11 amplop, pengeluaran terlacak, tagihan terpantau.">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/budget.js" defer></script>
+</head>
+<body data-halaman="index">
+<header class="situs">
+  <a class="merek" href="index.html">Duit Kas Rumah</a>
+  <p class="tagline">Uang gaji dijaga di meja makan — bukan di kepala.</p>
+  <nav class="utama" aria-label="Navigasi utama">
+    <a data-nav="index" href="index.html">Dasbor</a>
+    <a data-nav="amplop" href="amplop.html">Amplop</a>
+    <a data-nav="pengeluaran" href="pengeluaran.html">Pengeluaran</a>
+    <a data-nav="tagihan" href="tagihan.html">Tagihan</a>
+    <a data-nav="grafik" href="grafik.html">Grafik</a>
+    <a data-nav="simulasi" href="simulasi.html">Simulasi</a>
+  </nav>
+</header>
+<main>
+  <h1>Dasbor Keluarga Budi &amp; Sari — November 2026</h1>
+  <p>Gajian tiap tanggal 25. Gaji bulan ini dipecah ke 11 amplop; setiap rupiah punya tempatnya.</p>
+
+  <div class="ringkasan">
+    <div class="kotak"><div class="label">Gaji bulan ini</div><div class="nilai angka" id="gaji-besar">Rp 7.500.000</div></div>
+    <div class="kotak"><div class="label">Total amplop</div><div class="nilai angka" id="total-amplop">Rp 7.500.000</div></div>
+    <div class="kotak"><div class="label">Sudah terpakai</div><div class="nilai angka" id="total-terpakai">Rp 5.582.000</div></div>
+    <div class="kotak"><div class="label">Sisa di amplop</div><div class="nilai angka" id="sisa-amplop">Rp 1.918.000</div></div>
+  </div>
+
+  <div class="pita" id="pita-tagihan">Listrik PLN jatuh tempo 3 hari lagi — Rp 300.000 pada 1 Desember 2026. <a href="tagihan.html">Lihat semua tagihan</a></div>
+
+  <div class="grid dua">
+    <section class="kartu" aria-label="Pembagian amplop">
+      <h2>Pembagian gaji ke amplop</h2>
+      <div class="donut-bungkus">
+        <div id="donut-dasbor"></div>
+        <div id="legenda-dasbor"></div>
+      </div>
+      <p class="kecil">Total amplop selalu sama dengan gaji. Geser pembagiannya di halaman <a href="amplop.html">Amplop</a>.</p>
+    </section>
+
+    <section class="kartu" aria-label="Amplop paling banyak terpakai">
+      <h2>Paling banyak terpakai</h2>
+      <div id="amplop-atas"></div>
+      <p><a href="pengeluaran.html">Catat pengeluaran baru</a> — saldo amplop langsung berkurang.</p>
+    </section>
+  </div>
+
+  <div class="grid dua">
+    <section class="kartu" aria-label="Tujuan menabung">
+      <h2>Tujuan menabung</h2>
+      <div id="tujuan-ringkas"></div>
+      <p class="kecil">Dana darurat terkumpul Rp 2.250.000 dari target Rp 22.500.000 (10%).</p>
+    </section>
+
+    <section class="kartu" aria-label="Tagihan terdekat">
+      <h2>Tagihan terdekat — Desember 2026</h2>
+      <div id="tagihan-ringkas"></div>
+      <p>8 tagihan, total komitmen Rp 2.682.000. <a href="tagihan.html">Buka kalender tagihan</a></p>
+    </section>
+  </div>
+
+  <section class="kartu">
+    <h2>Apa yang bisa dilakukan di sini?</h2>
+    <ul>
+      <li><strong>Amplop:</strong> ubah gaji dan geser persen tiap amplop — total tetap 100%.</li>
+      <li><strong>Pengeluaran:</strong> catat belanja, saldo amplop dan grafik ikut berubah.</li>
+      <li><strong>Tagihan:</strong> lihat sisa hari tiap tagihan dan tandai yang sudah dibayar.</li>
+      <li><strong>Grafik:</strong> bandingkan alokasi dengan realisasi per amplop.</li>
+      <li><strong>Simulasi:</strong> lihat apa yang terjadi kalau gaji turun 20%.</li>
+    </ul>
+    <p class="kecil">Semua data tersimpan di peramban ini saja (localStorage). Tidak ada akun, tidak ada jaringan.</p>
+  </section>
+</main>
+<footer class="situs">
+  <p>Duit Kas Rumah — dibuat untuk Keluarga Budi &amp; Sari, Surabaya. Angka contoh November 2026.</p>
+  <div class="tombol-baris"><button type="button" class="sekunder tombol-reset">Reset ke data contoh</button></div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amplop — Duit Kas Rumah</title>
+<meta name="description" content="Bagi gaji ke 11 amplop dengan slider. Total amplop selalu sama dengan gaji.">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/budget.js" defer></script>
+</head>
+<body data-halaman="amplop">
+<header class="situs">
+  <a class="merek" href="index.html">Duit Kas Rumah</a>
+  <p class="tagline">Uang gaji dijaga di meja makan — bukan di kepala.</p>
+  <nav class="utama" aria-label="Navigasi utama">
+    <a data-nav="index" href="index.html">Dasbor</a>
+    <a data-nav="amplop" href="amplop.html">Amplop</a>
+    <a data-nav="pengeluaran" href="pengeluaran.html">Pengeluaran</a>
+    <a data-nav="tagihan" href="tagihan.html">Tagihan</a>
+    <a data-nav="grafik" href="grafik.html">Grafik</a>
+    <a data-nav="simulasi" href="simulasi.html">Simulasi</a>
+  </nav>
+</header>
+<main>
+  <h1>Amplop: bagi gaji sebelum dibelanjakan</h1>
+  <p>Metode amplop — begitu gaji masuk tanggal 25, uang langsung dipisah. Yang tidak ada amplopnya, tidak dibelanjakan.</p>
+
+  <section class="kartu">
+    <label for="input-gaji">Gaji bulan ini (Rp)</label>
+    <input type="number" id="input-gaji" min="100000" step="50000" value="7500000">
+    <p class="kecil">Ubah gaji dan semua amplop ikut menyesuaikan menurut persennya.</p>
+    <p>Total pembagian: <strong class="angka" id="total-persen">100%</strong> — total amplop <strong class="angka" id="total-rupiah">Rp 7.500.000</strong></p>
+    <p class="kecil" id="peringatan-total">Total selalu 100% — setiap geseran diambil dari amplop Sisa / Jaga-jaga.</p>
+  </section>
+
+  <section class="kartu">
+    <h2>Geser pembagian amplop</h2>
+    <p class="kecil">Menggeser satu amplop ke atas akan mengurangi amplop Sisa / Jaga-jaga dengan jumlah yang sama, supaya total tetap 100%. Amplop Sisa tidak bisa kurang dari 0%.</p>
+    <div id="daftar-slider"></div>
+  </section>
+
+  <section class="kartu">
+    <h2>Kenapa 11 amplop?</h2>
+    <p>Makan paling besar (35%) karena keluarga empat orang. Cicilan 15% sudah termasuk cicilan motor dan HP. Darurat 5% tidak dibelanjakan — ditabung, bulan ini Rp 375.000 sehingga dana darurat menjadi Rp 2.250.000.</p>
+    <p><a href="pengeluaran.html">Lihat pengeluaran tiap amplop</a> · <a href="grafik.html">Lihat grafik alokasi</a> · <a href="index.html">Kembali ke dasbor</a></p>
+  </section>
+</main>
+<footer class="situs">
+  <p>Duit Kas Rumah — pembagian amplop tersimpan otomatis di peramban ini.</p>
+  <div class="tombol-baris"><button type="button" class="sekunder tombol-reset">Reset ke data contoh</button></div>
+</footer>
+</body>
+</html>

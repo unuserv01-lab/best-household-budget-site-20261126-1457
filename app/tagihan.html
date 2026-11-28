@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tagihan — Duit Kas Rumah</title>
+<meta name="description" content="Kalender tagihan Desember 2026: 8 tagihan, total Rp 2.682.000, lengkap dengan sisa hari dan tanda sudah dibayar.">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/budget.js" defer></script>
+</head>
+<body data-halaman="tagihan">
+<header class="situs">
+  <a class="merek" href="index.html">Duit Kas Rumah</a>
+  <p class="tagline">Uang gaji dijaga di meja makan — bukan di kepala.</p>
+  <nav class="utama" aria-label="Navigasi utama">
+    <a data-nav="index" href="index.html">Dasbor</a>
+    <a data-nav="amplop" href="amplop.html">Amplop</a>
+    <a data-nav="pengeluaran" href="pengeluaran.html">Pengeluaran</a>
+    <a data-nav="tagihan" href="tagihan.html">Tagihan</a>
+    <a data-nav="grafik" href="grafik.html">Grafik</a>
+    <a data-nav="simulasi" href="simulasi.html">Simulasi</a>
+  </nav>
+</header>
+<main>
+  <h1>Tagihan — Desember 2026</h1>
+  <p>Delapan tagihan rutin, dihitung sisa harinya dari hari ini. Tandai yang sudah dibayar supaya total komitmen ikut berkurang.</p>
+
+  <div class="ringkasan">
+    <div class="kotak"><div class="label">Total komitmen</div><div class="nilai angka" id="total-komitmen">Rp 2.682.000</div></div>
+    <div class="kotak"><div class="label">Sudah dibayar</div><div class="nilai angka" id="terbayar-total">Rp 0</div></div>
+    <div class="kotak"><div class="label">Sisa yang harus dibayar</div><div class="nilai angka" id="sisa-komitmen">Rp 2.682.000</div></div>
+    <div class="kotak"><div class="label">Paling dekat</div><div class="nilai" id="tagihan-terdekat" style="font-size:1.05rem">Listrik PLN — Rp 300.000, 3 hari lagi</div></div>
+  </div>
+
+  <section class="kartu">
+    <h2>Kalender tagihan</h2>
+    <ul class="daftar" id="daftar-tagihan"></ul>
+  </section>
+
+  <section class="kartu">
+    <h2>Cara membaca kalender ini</h2>
+    <p>Tagihan yang jatuh tempo 3 hari lagi atau kurang diberi tanda merah. Cicilan motor Rp 750.000 dan cicilan HP Rp 375.000 sama-sama jatuh tempo 5 Desember — siapkan Rp 1.125.000 di awal bulan. Uang itu sudah ada di amplop Cicilan.</p>
+    <p><a href="amplop.html">Periksa amplop Cicilan</a> · <a href="index.html">Kembali ke dasbor</a></p>
+  </section>
+</main>
+<footer class="situs">
+  <p>Duit Kas Rumah — status dibayar tersimpan di peramban ini.</p>
+  <div class="tombol-baris"><button type="button" class="sekunder tombol-reset">Reset ke data contoh</button></div>
+</footer>
+</body>
+</html>

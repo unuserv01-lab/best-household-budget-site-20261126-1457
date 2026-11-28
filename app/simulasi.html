@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulasi — Duit Kas Rumah</title>
+<meta name="description" content="Simulasi kalau gaji turun: bandingkan amplop normal dengan gaji yang berkurang dan lihat apa yang harus dipotong dulu.">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/budget.js" defer></script>
+</head>
+<body data-halaman="simulasi">
+<header class="situs">
+  <a class="merek" href="index.html">Duit Kas Rumah</a>
+  <p class="tagline">Uang gaji dijaga di meja makan — bukan di kepala.</p>
+  <nav class="utama" aria-label="Navigasi utama">
+    <a data-nav="index" href="index.html">Dasbor</a>
+    <a data-nav="amplop" href="amplop.html">Amplop</a>
+    <a data-nav="pengeluaran" href="pengeluaran.html">Pengeluaran</a>
+    <a data-nav="tagihan" href="tagihan.html">Tagihan</a>
+    <a data-nav="grafik" href="grafik.html">Grafik</a>
+    <a data-nav="simulasi" href="simulasi.html">Simulasi</a>
+  </nav>
+</header>
+<main>
+  <h1>Simulasi: kalau gaji turun</h1>
+  <p>Geser dan lihat dua skenario berdampingan. Kebutuhan wajib tidak ikut turun — harga beras tidak peduli gaji kita.</p>
+
+  <section class="kartu">
+    <label for="slider-turun">Seberapa besar gaji turun?</label>
+    <input type="range" id="slider-turun" min="0" max="50" step="5" value="20" aria-label="Persen gaji turun">
+    <p><strong id="label-turun">Gaji turun 20% — dari Rp 7.500.000 menjadi Rp 6.000.000</strong></p>
+    <div class="tombol-baris" role="group" aria-label="Skenario cepat">
+      <button type="button" class="sekunder" data-potong="0">Tetap 0%</button>
+      <button type="button" class="sekunder" data-potong="10">Turun 10%</button>
+      <button type="button" class="sekunder" data-potong="20">Turun 20%</button>
+      <button type="button" class="sekunder" data-potong="30">Turun 30%</button>
+    </div>
+  </section>
+
+  <div class="kolom-dua">
+    <section class="skenario">
+      <h2>Normal — gaji <span class="angka" id="gaji-normal">Rp 7.500.000</span></h2>
+      <div id="tabel-normal"></div>
+    </section>
+    <section class="skenario tertekan">
+      <h2>Simulasi — gaji <span class="angka" id="gaji-baru">Rp 6.000.000</span></h2>
+      <div id="tabel-turun"></div>
+    </section>
+  </div>
+
+  <section class="kartu">
+    <h2>Kesimpulan</h2>
+    <p id="kesimpulan-simulasi">Kebutuhan wajib (Makan, Transport, Listrik &amp; Air, Sekolah, Cicilan) tetap Rp 6.000.000 karena harga tidak ikut turun.</p>
+    <p><a href="amplop.html">Atur ulang amplop untuk gaji yang lebih kecil</a> · <a href="index.html">Kembali ke dasbor</a></p>
+  </section>
+</main>
+<footer class="situs">
+  <p>Duit Kas Rumah — simulasi hanya mengubah tampilan; gaji dan amplop asli tidak berubah.</p>
+  <div class="tombol-baris"><button type="button" class="sekunder tombol-reset">Reset ke data contoh</button></div>
+</footer>
+</body>
+</html>

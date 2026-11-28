@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grafik — Duit Kas Rumah</title>
+<meta name="description" content="Diagram lingkaran alokasi lawan realisasi dan batang per amplop: rencana Rp 7.500.000 lawan yang benar-benar terpakai.">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/budget.js" defer></script>
+</head>
+<body data-halaman="grafik">
+<header class="situs">
+  <a class="merek" href="index.html">Duit Kas Rumah</a>
+  <p class="tagline">Uang gaji dijaga di meja makan — bukan di kepala.</p>
+  <nav class="utama" aria-label="Navigasi utama">
+    <a data-nav="index" href="index.html">Dasbor</a>
+    <a data-nav="amplop" href="amplop.html">Amplop</a>
+    <a data-nav="pengeluaran" href="pengeluaran.html">Pengeluaran</a>
+    <a data-nav="tagihan" href="tagihan.html">Tagihan</a>
+    <a data-nav="grafik" href="grafik.html">Grafik</a>
+    <a data-nav="simulasi" href="simulasi.html">Simulasi</a>
+  </nav>
+</header>
+<main>
+  <h1>Grafik — rencana lawan kenyataan</h1>
+  <p>Alokasi Rp 7.500.000 lawan realisasi Rp 5.582.000. Batang yang hampir penuh berarti amplopnya hampir habis.</p>
+
+  <div class="grid dua">
+    <section class="kartu" aria-label="Diagram alokasi">
+      <h2>Alokasi — rencana</h2>
+      <div class="donut-bungkus">
+        <div id="donut-alokasi"></div>
+        <div id="legenda-alokasi"></div>
+      </div>
+    </section>
+    <section class="kartu" aria-label="Diagram realisasi">
+      <h2>Realisasi — terpakai</h2>
+      <div class="donut-bungkus">
+        <div id="donut-realisasi"></div>
+        <div id="legenda-realisasi"></div>
+      </div>
+    </section>
+  </div>
+
+  <section class="kartu">
+    <h2>Alokasi lawan realisasi per amplop</h2>
+    <div id="batang-perbandingan"></div>
+  </section>
+
+  <section class="kartu">
+    <h2>Angka lengkap</h2>
+    <div id="tabel-grafik"></div>
+    <p class="kecil">Amplop Listrik &amp; Air sudah terpakai 85% (Rp 512.000 dari Rp 600.000) — paling tipis sisanya. Amplop Darurat tidak terpakai karena uangnya ditabung, bukan dibelanjakan.</p>
+    <p><a href="pengeluaran.html">Catat pengeluaran supaya grafik ini berubah</a> · <a href="index.html">Kembali ke dasbor</a></p>
+  </section>
+</main>
+<footer class="situs">
+  <p>Duit Kas Rumah — grafik dihitung ulang dari data yang sama dengan halaman lain.</p>
+  <div class="tombol-baris"><button type="button" class="sekunder tombol-reset">Reset ke data contoh</button></div>
+</footer>
+</body>
+</html>
